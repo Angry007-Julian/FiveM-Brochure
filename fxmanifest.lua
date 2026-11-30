@@ -19,4 +19,4 @@ files {
     'html/img/*.png'
 }
 
-dependency 'es_extended'
+-- Unterstützt sowohl ox_inventory als auch es_extended
