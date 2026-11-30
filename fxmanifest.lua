@@ -5,7 +5,7 @@ lua54 'yes'
 name 'brochure'
 author 'Angry007'
 description 'Benutzbare Items (Karte/Broschüre), die ein PNG als NUI-Overlay anzeigen'
-version '1.1.1'
+version '1.1.2'
 
 dependency 'ox_inventory'
 
