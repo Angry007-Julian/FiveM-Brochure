@@ -6,6 +6,7 @@ for itemName, image in pairs(Config.Items) do
         exports(itemName, function(event, item, inventory, slot, data)
             if event == 'usingItem' then
                 TriggerClientEvent('brochure:open', inventory.id, image)
+                return true
             end
         end)
     end
