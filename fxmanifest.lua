@@ -5,7 +5,9 @@ lua54 'yes'
 name 'brochure'
 author 'Angry007'
 description 'Benutzbare Items (Karte/Broschüre), die ein PNG als NUI-Overlay anzeigen'
-version '1.1.0'
+version '1.1.1'
+
+dependency 'ox_inventory'
 
 shared_script 'config.lua'
 server_script 'server/main.lua'
