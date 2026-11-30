@@ -3,8 +3,9 @@ game 'gta5'
 lua54 'yes'
 
 name 'brochure'
+author 'Angry007'
 description 'Benutzbare Items (Karte/Broschüre), die ein PNG als NUI-Overlay anzeigen'
-version '1.0.0'
+version '1.1.0'
 
 shared_script 'config.lua'
 server_script 'server/main.lua'
